@@ -1,0 +1,15 @@
+# Core ML/Audio Libraries
+transformers
+datasets
+accelerate
+torch
+torchaudio
+torchcodec
+
+# Data Processing
+pydub
+pandas
+scipy
+
+# Transcription
+openai-whisper
